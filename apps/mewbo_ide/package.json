@@ -16,19 +16,19 @@
     "test:ci": "vitest run"
   },
   "dependencies": {
-    "dockerode": "^4.0.12",
-    "fastify": "^5.11.0",
-    "zod": "^3.25.76"
+    "dockerode": "^5.0.1",
+    "fastify": "^5.12.6",
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/dockerode": "^4.0.1",
     "@types/node": "^20.11.18",
-    "@typescript-eslint/eslint-plugin": "^8.0.0",
-    "@typescript-eslint/parser": "^8.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
     "eslint": "^8.57.0",
     "tsx": "^4.19.0",
     "typescript": "^5.5.4",
-    "vitest": "^1.6.0"
+    "vitest": "^4.1.11"
   },
   "engines": {
     "node": ">=20.11"
